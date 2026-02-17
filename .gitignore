@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Dependencies (local install for Nuke)
+deps/
+
+# Environment / secrets
+.env
+
+# Outputs
+output/
+
+# Nuke temp
+comfybridge/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
