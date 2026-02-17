@@ -22,8 +22,8 @@ def _load_workflow():
     if not path:
         return  # user cancelled
 
-    import python.node_builder as nb
-    group = nb.build_group(path)
+    import python.nuke_group as ng
+    group = ng.build_group(path)
     if group:
         nuke.message(f"Created node: {group.name()}")
 
